@@ -8,9 +8,9 @@ export function Portfolio() {
     <section id="portfolio" className="py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
-          eyebrow="Selected Work"
-          title="Gym websites that drive real results"
-          description="Every project is built around one goal: more members through the door."
+          eyebrow="Branches"
+          title="Branches that drive real results"
+          description="Every branch is built around one goal: achieve your physique dream."
         />
 
         <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">

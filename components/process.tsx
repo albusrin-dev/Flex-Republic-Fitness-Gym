@@ -7,8 +7,8 @@ export function Process() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="The Process"
-          title="From audit to optimized in four steps"
-          description="A clear, proven process that gets your gym online fast — and keeps it converting."
+          title="From free memebership to transforming your physique"
+          description="Ready to transform your physique? Get to the process."
         />
 
         <ol className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

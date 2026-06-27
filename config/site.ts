@@ -1,232 +1,168 @@
-/**
- * SINGLE SOURCE OF TRUTH
- * ----------------------
- * Edit ONLY this file to rebrand the entire website for a new client.
- * Every section of the UI renders dynamically from the values below.
- */
-
-export type CTA = {
-  label: string
-  href: string
-}
-
-export type Stat = {
-  label: string
-  value: string
-}
-
-export type Testimonial = {
-  name: string
-  role: string
-  quote: string
-  image: string
-}
-
-export type Project = {
-  name: string
-  category: string
-  result: string
-  description: string
-  image: string
-  link: string
-}
-
-export type Service = {
-  name: string
-  price: string
-  description: string
-  features: string[]
-  cta: string
-  href: string
-  highlighted?: boolean
-}
-
-export type ProcessStep = {
-  step: string
-  title: string
-  description: string
-}
-
 export const siteConfig = {
   brand: {
-    name: "Macho Code",
-    initials: "MC",
-    tagline: "Gym Website Specialist",
+    name: "Flex Republic Fitness Gym Iloilo - Plaza Jaro",
+    initials: "FR",
+    tagline: "No excuses. Just results.",
     description:
-      "High-converting gym websites that turn visitors into paying members.",
-    email: "hallowpers@gmail.com",
+      "Affordable, results-driven fitness in Iloilo. Train smarter with coaching support, flexible access, and one of the lowest trainer fees in the city.",
+    email: "flexrepublicgym@gmail.com",
     socials: [
-      { label: "Twitter", href: "#" },
-      { label: "Instagram", href: "#" },
-      { label: "LinkedIn", href: "#" },
+      { label: "Facebook", href: "#" },
     ],
   },
 
   nav: [
-    { label: "Work", href: "#portfolio" },
+    { label: "Branch", href: "#portfolio" },
     { label: "Services", href: "#services" },
     { label: "Process", href: "#process" },
     { label: "Contact", href: "#contact" },
   ],
 
   hero: {
-    badge: "Available for new projects",
-    headline: "I help gym owners get more members with high-converting websites",
+    badge: "4.4K followers • Open everyday",
+    headline: "Train at Iloilo’s most affordable gym — starting at ₱499/month",
     subheadline:
-      "Websites engineered to turn casual visitors into paying members — built fast, optimized for leads, and designed to make your gym look unmissable.",
+      "No membership fee. Free beginner program. Coaching support included. Join Flex Republic and level up your fitness game today.",
     ctas: [
-      { label: "View My Work", href: "#portfolio" },
-      { label: "Get a Free Demo", href: "#contact" },
-    ] as CTA[],
+      { label: "Join Now", href: "#contact" },
+      { label: "View Rates", href: "#services" },
+    ],
     image: "/images/hero.png",
   },
 
   stats: [
-    { label: "Avg. Membership Growth", value: "+120%" },
-    { label: "Lead Increase", value: "3x" },
-    { label: "Gym Clients Served", value: "50+" },
-    { label: "Avg. Build Time", value: "14 days" },
-  ] as Stat[],
+    { label: "Starting Price", value: "₱499/mo" },
+    { label: "Membership Fee", value: "None" },
+    { label: "Branches", value: "2 Locations" },
+    { label: "Open", value: "Daily" },
+  ],
 
-  trustedBy: ["IRON GYM", "PULSE FITNESS", "APEX BOX", "FORGE ATHLETIC", "RISE STUDIO"],
+  trustedBy: ["4.4K FOLLOWERS", "ILOILO FITNESS COMMUNITY"],
 
   projects: [
     {
-      name: "Iron Gym",
-      category: "Strength & Conditioning",
-      result: "+200 leads / month",
+      name: "Flex Republic Jaro Plaza",
+      category: "Main Branch",
+      result: "High member retention",
       description:
-        "A bold, conversion-first redesign with a free-trial funnel that tripled qualified inquiries.",
+        "Located at Top Floor, New Empress Pension Palace Bldg., Brgy. Benedicto, Jaro, Iloilo City.",
       image: "/images/project1.png",
       link: "#",
     },
     {
-      name: "Pulse Fitness Studio",
-      category: "Boutique Studio",
-      result: "+85% class bookings",
+      name: "Flex Republic B. Complex",
+      category: "Second Branch",
+      result: "Dual gym access",
       description:
-        "Integrated class schedule and one-tap booking turned browsers into booked sessions.",
+        "4th Floor, B Lifestyle Complex Diversion Road, Jaro, Iloilo City.",
       image: "/images/project2.png",
       link: "#",
     },
-    {
-      name: "Iron Fist MNL",
-      category: "CrossFit Box",
-      result: "+150 trial sign-ups",
-      description:
-        "Trainer profiles, social proof, and a sticky lead form built for mobile-first members.",
-      image: "/images/project3.png",
-      link: "https://boxing-ph.lovable.app/",
-    },
-  ] as Project[],
+  ],
 
   testimonials: [
     {
-      name: "James Carter",
-      role: "Owner, Iron Gym",
+      name: "Gym Member",
+      role: "Student Plan",
       quote:
-        "We doubled our leads in the first 30 days. The site finally matches the energy of our gym.",
+        "Super affordable and beginner-friendly. The free workout program really helped me start.",
       image: "/images/testimonial1.png",
     },
     {
-      name: "Sarah Mitchell",
-      role: "Founder, Pulse Fitness Studio",
+      name: "Gym Member",
+      role: "Professional Plan",
       quote:
-        "Bookings went through the roof. Members tell me the website is the reason they walked in.",
+        "No membership fee and great coaching support. Best value gym in Iloilo.",
       image: "/images/testimonial2.png",
     },
     {
-      name: "Devon Brooks",
-      role: "Head Coach, Iron Fist MNL",
+      name: "Gym Member",
+      role: "Dual Pass User",
       quote:
-        "Fast, beautiful, and built to convert. Macho Code understands gyms better than any agency we tried.",
+        "Having access to two gyms with one membership is a huge advantage.",
       image: "/images/testimonial3.png",
     },
-  ] as Testimonial[],
+  ],
 
   services: [
     {
-      name: "Starter",
-      price: "PHP 9,000",
-      description: "A sharp single-page site to start capturing leads.",
+      name: "Student Plan",
+      price: "₱499/month",
+      description: "Best entry-level fitness plan for students.",
       features: [
-        "High-converting landing page",
-        "Mobile optimized",
-        "Lead capture form",
-        "1-week delivery",
+        "1 Month Gym Access",
+        "FREE Beginner Workout Program",
+        "1-Day Coaching Assistance",
+        "No Membership Fee",
       ],
-      cta: "Get Started",
+      cta: "Join Now",
       href: "#contact",
     },
     {
-      name: "Standard",
-      price: "PHP 15,000",
-      description: "A complete multi-page site with a lead funnel.",
+      name: "Professional Plan",
+      price: "₱599/month",
+      description: "Full access plan for working professionals.",
       features: [
-        "Multi-page website",
-        "Lead generation funnel",
-        "On-page SEO setup",
-        "Class & schedule section",
-        "2-week delivery",
+        "1 Month Gym Access",
+        "FREE Beginner Workout Program",
+        "1-Day Coaching Assistance",
+        "No Membership Fee",
       ],
-      cta: "Get Started",
+      cta: "Join Now",
       href: "#contact",
       highlighted: true,
     },
     {
-      name: "Premium",
-      price: "PHP 50,000",
-      description: "Everything you need to dominate your local market.",
+      name: "Dual Pass",
+      price: "₱599 - ₱749/month",
+      description: "One membership, access to two gyms.",
       features: [
-        "Full conversion funnel",
-        "Email & lead automation",
-        "Custom design system",
-        "Advanced SEO & analytics",
-        "Priority support",
+        "Access to Jaro Plaza & B. Complex",
+        "Flexible training locations",
+        "Student & Professional rates available",
       ],
-      cta: "Get Started",
+      cta: "Join Now",
       href: "#contact",
     },
-  ] as Service[],
+  ],
 
   process: [
     {
       step: "01",
-      title: "Audit",
-      description: "I analyze your current website, competitors, and member journey.",
+      title: "Sign Up",
+      description: "Choose your plan — no membership fee required.",
     },
     {
       step: "02",
-      title: "Build",
-      description: "I design and develop a fast, conversion-focused site for your gym.",
+      title: "Start Training",
+      description: "Get your free beginner workout program and start immediately.",
     },
     {
       step: "03",
-      title: "Launch",
-      description: "We deploy, connect your tools, and go live with confidence.",
+      title: "Get Guidance",
+      description: "Enjoy 1-day coaching assistance to kickstart your journey.",
     },
     {
       step: "04",
-      title: "Optimize",
-      description: "I track results and refine the site to keep leads climbing.",
+      title: "Level Up",
+      description: "Upgrade with personal coaching as low as ₱2,499/month.",
     },
-  ] as ProcessStep[],
+  ],
 
   contact: {
-    headline: "Get your free gym website demo",
+    headline: "Join Flex Republic Today",
     subheadline:
-      "Tell me about your gym and I'll send back a custom demo — no commitment, no pressure.",
+      "Visit us at Jaro Plaza or message us to get started. No excuses. Just results.",
     fields: [
-      { name: "name", label: "Your Name", type: "text", placeholder: "John Smith" },
-      { name: "gymName", label: "Gym Name", type: "text", placeholder: "Iron Gym" },
-      { name: "email", label: "Email", type: "email", placeholder: "you@gym.com" },
+      { name: "name", label: "Your Name", type: "text", placeholder: "Juan Dela Cruz" },
+      { name: "gymName", label: "Preferred Branch", type: "text", placeholder: "Jaro Plaza or B. Complex" },
+      { name: "email", label: "Email", type: "email", placeholder: "you@email.com" },
     ],
-    submitLabel: "Get My Free Demo",
+    submitLabel: "Join Now",
   },
 
   footer: {
-    note: "Designing & building high-converting websites for gyms worldwide.",
+    note:
+      "Top Floor, New Empress Pension Palace Bldg., Brgy. Benedicto, Jaro, Iloilo City • 0908 396 9381",
   },
 }
-
-export type SiteConfig = typeof siteConfig

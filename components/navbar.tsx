@@ -32,7 +32,7 @@ export function Navbar() {
         </ul>
 
         <div className="hidden md:block">
-          <Button render={<a href="#contact" />}>Get a Free Demo</Button>
+          <Button render={<a href="#contact" />}>Get a free membership</Button>
         </div>
 
         <button

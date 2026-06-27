@@ -23,7 +23,7 @@ export function ContactForm() {
         <div className="rounded-3xl border border-border bg-card p-8 sm:p-10">
           <div className="flex flex-col gap-3 text-center">
             <span className="mx-auto text-xs font-semibold uppercase tracking-widest text-primary">
-              Free Demo
+              Free Consultation
             </span>
             <h2 className="text-balance text-3xl font-bold tracking-tight sm:text-4xl">
               {contact.headline}
